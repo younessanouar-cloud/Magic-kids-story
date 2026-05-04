@@ -1,0 +1,25 @@
+{
+  "entities": {
+    "Story": {
+      "title": "Story",
+      "description": "A saved magical story for children",
+      "type": "object",
+      "properties": {
+        "text": { "type": "string" },
+        "imageUrl": { "type": "string" },
+        "audioUrl": { "type": "string" },
+        "theme": { "type": "string" },
+        "language": { "type": "string" },
+        "userId": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["text", "userId", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/stories/{storyId}": {
+      "schema": "Story",
+      "description": "Collection of saved stories"
+    }
+  }
+}
